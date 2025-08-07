@@ -15,3 +15,13 @@ int lower_bound_idx(const vector<int>& a, int target) {
 int gcd_val(int a, int b) {
     return b == 0 ? a : gcd_val(b, a % b);
 }
+
+long long fast_pow(long long base, long long exp) {
+    long long res = 1;
+    while (exp > 0) {
+        if (exp & 1) res *= base;
+        base *= base;
+        exp >>= 1;
+    }
+    return res;
+}
