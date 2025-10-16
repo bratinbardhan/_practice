@@ -11,3 +11,7 @@ int lower_bound_idx(const vector<int>& a, int target) {
     }
     return l;
 }
+
+int gcd_val(int a, int b) {
+    return b == 0 ? a : gcd_val(b, a % b);
+}
