@@ -25,3 +25,9 @@ long long fast_pow(long long base, long long exp) {
     }
     return res;
 }
+
+bool is_sorted_non_dec(const vector<int>& v) {
+    for (size_t i = 1; i < v.size(); ++i)
+        if (v[i] < v[i - 1]) return false;
+    return true;
+}
